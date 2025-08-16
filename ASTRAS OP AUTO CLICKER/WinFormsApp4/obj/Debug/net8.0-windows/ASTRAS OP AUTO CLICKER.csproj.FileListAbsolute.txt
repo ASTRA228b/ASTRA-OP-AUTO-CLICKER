@@ -1,0 +1,16 @@
+C:\Users\brian\source\repos\WinFormsApp4\WinFormsApp4\bin\Debug\net8.0-windows\ASTRAS OP AUTO CLICKER.exe
+C:\Users\brian\source\repos\WinFormsApp4\WinFormsApp4\bin\Debug\net8.0-windows\ASTRAS OP AUTO CLICKER.deps.json
+C:\Users\brian\source\repos\WinFormsApp4\WinFormsApp4\bin\Debug\net8.0-windows\ASTRAS OP AUTO CLICKER.runtimeconfig.json
+C:\Users\brian\source\repos\WinFormsApp4\WinFormsApp4\bin\Debug\net8.0-windows\ASTRAS OP AUTO CLICKER.dll
+C:\Users\brian\source\repos\WinFormsApp4\WinFormsApp4\bin\Debug\net8.0-windows\ASTRAS OP AUTO CLICKER.pdb
+C:\Users\brian\source\repos\WinFormsApp4\WinFormsApp4\obj\Debug\net8.0-windows\WinFormsApp4.Form1.resources
+C:\Users\brian\source\repos\WinFormsApp4\WinFormsApp4\obj\Debug\net8.0-windows\ASTRAS OP AUTO CLICKER.csproj.GenerateResource.cache
+C:\Users\brian\source\repos\WinFormsApp4\WinFormsApp4\obj\Debug\net8.0-windows\ASTRAS OP AUTO CLICKER.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\brian\source\repos\WinFormsApp4\WinFormsApp4\obj\Debug\net8.0-windows\ASTRAS OP AUTO CLICKER.AssemblyInfoInputs.cache
+C:\Users\brian\source\repos\WinFormsApp4\WinFormsApp4\obj\Debug\net8.0-windows\ASTRAS OP AUTO CLICKER.AssemblyInfo.cs
+C:\Users\brian\source\repos\WinFormsApp4\WinFormsApp4\obj\Debug\net8.0-windows\ASTRAS OP AUTO CLICKER.csproj.CoreCompileInputs.cache
+C:\Users\brian\source\repos\WinFormsApp4\WinFormsApp4\obj\Debug\net8.0-windows\ASTRAS OP AUTO CLICKER.dll
+C:\Users\brian\source\repos\WinFormsApp4\WinFormsApp4\obj\Debug\net8.0-windows\refint\ASTRAS OP AUTO CLICKER.dll
+C:\Users\brian\source\repos\WinFormsApp4\WinFormsApp4\obj\Debug\net8.0-windows\ASTRAS OP AUTO CLICKER.pdb
+C:\Users\brian\source\repos\WinFormsApp4\WinFormsApp4\obj\Debug\net8.0-windows\ASTRAS OP AUTO CLICKER.genruntimeconfig.cache
+C:\Users\brian\source\repos\WinFormsApp4\WinFormsApp4\obj\Debug\net8.0-windows\ref\ASTRAS OP AUTO CLICKER.dll

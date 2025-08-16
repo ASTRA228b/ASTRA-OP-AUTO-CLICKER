@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ASTRAS OP AUTO CLICKER/1.0.0": {
+        "runtime": {
+          "ASTRAS OP AUTO CLICKER.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ASTRAS OP AUTO CLICKER/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
